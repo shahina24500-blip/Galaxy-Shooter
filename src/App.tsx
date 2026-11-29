@@ -84,7 +84,6 @@ export default function App() {
 
     const engine = new GameEngine(canvasRef.current);
     engineRef.current = engine;
-    (window as any).__engine = engine;
 
     engine.onStateChange = (newState) => {
       setGameState(newState);
